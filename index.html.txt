@@ -1,0 +1,31 @@
+<div class="profile-card">
+  <div class="top-section">
+    <div class="avatar-container">
+      <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Timur" alt="Timur" class="avatar">
+    </div>
+    <h1 class="name">Тимур</h1>
+    <p class="status">Legendary Friend • Pro Coder</p>
+  </div>
+
+  <div class="stats-section">
+    <div class="stat-item">
+      <span>Интеллект</span>
+      <div class="bar"><div class="fill" style="width: 95%;"></div></div>
+    </div>
+    <div class="stat-item">
+      <span>Юмор</span>
+      <div class="bar"><div class="fill" style="width: 100%;"></div></div>
+    </div>
+    <div class="stat-item">
+      <span>Скилл в играх</span>
+      <div class="bar"><div class="fill" style="width: 85%;"></div></div>
+    </div>
+  </div>
+
+  <div class="buttons">
+    <a href="#" class="btn message">Написать Тимуру</a>
+    <a href="#" class="btn secret" onclick="showSecret()">Секретный факт</a>
+  </div>
+  
+  <p id="secret-text" class="hidden">Тимур умеет готовить лучшие пельмени в мире!</p>
+</div>
